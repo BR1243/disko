@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Новогодняя дискотека — 25 декабря 2026</title>
-<meta name="description" content="Школьная новогодняя дискотека 25 декабря 2026 года. Школьная новогодняя дискотека для 5–7 и 8–11 классов: программа вечера, коробка желаний и контакты организаторов.">
+<meta name="description" content="Школьная новогодняя дискотека 25 декабря 2026 года. Программа вечера, коробка желаний и контакты организаторов.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
 <style>
 :root{
@@ -88,6 +88,24 @@ h2 span{color:var(--gold)}
 .link-tel{color:var(--teal);text-decoration:none;border-bottom:1px dashed rgba(87,217,196,.5)}
 footer{border-top:1px solid rgba(255,255,255,.08);margin-top:48px;padding:26px 0 34px;text-align:center;color:var(--muted);font-size:.95rem}
 footer b{color:var(--gold)}
+/* плашки расписания в шапке */
+.sched{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.sched span{background:rgba(87,217,196,.12);color:var(--teal);border:1px solid rgba(87,217,196,.35);
+  padding:7px 16px;border-radius:999px;font-weight:600;font-size:.94rem}
+/* путеводитель по странице */
+.guide{margin-top:26px;padding-top:4px}
+.guide-title{color:var(--muted);font-size:.82rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px}
+.guide-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.guide-links a{color:#fff;text-decoration:none;background:var(--card);border:1px solid rgba(245,194,107,.3);
+  padding:9px 18px;border-radius:999px;font-size:.94rem;font-weight:600;transition:transform .15s,border-color .2s,background .2s}
+.guide-links a:hover{transform:translateY(-2px);border-color:rgba(245,194,107,.6);background:var(--card2)}
+.guide-links a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+/* правила внутри карточки */
+.rules-list li{color:var(--muted);margin:9px 0 0 18px;font-size:.94rem;text-align:left}
+.rules-list b{color:var(--gold)}
+/* контакты — кнопки-ссылки в ряд */
+.c-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+section{scroll-margin-top:24px}
 /* появление блоков */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .reveal.on{opacity:1;transform:none}
@@ -111,9 +129,13 @@ footer b{color:var(--gold)}
 </div>
 
 <header class="wrap" id="top">
-  <span class="badge">✦ 25 декабря 2026 года ✦</span>
+  <span class="badge">🎄 25 декабря 2026</span>
   <h1>Новогодняя <em>дискотека</em></h1>
-  <p class="lead">Один вечер, чтобы поставить <b>громче</b>, одеться <b>ярче</b> и загадать желание <b>смелее</b>. <b>5–7 классы</b> — с 14:00 до 15:00, <b>8–11 классы</b> — с 17:00 до 20:00.</p>
+  <p class="lead">Танцы, конкурсы, призы и коробка желаний — встречаем самый сказочный вечер года вместе!</p>
+  <div class="sched">
+    <span>🕺 5–7 классы — с 14:00 до 16:00</span>
+    <span>🎉 8–11 классы — с 17:00 до 20:00</span>
+  </div>
   <div class="count" id="count">
     <div class="cell"><b id="d">—</b><span>дней</span></div>
     <div class="cell"><b id="h">—</b><span>часов</span></div>
@@ -124,6 +146,16 @@ footer b{color:var(--gold)}
     <a class="btn btn-gold" href="#wishes">🎁 Написать желание</a>
     <a class="btn btn-ghost" href="#program">Программа вечера</a>
   </div>
+
+  <div class="guide reveal">
+    <p class="guide-title">Путеводитель по странице</p>
+    <div class="guide-links">
+      <a href="#program">🕺 Программа</a>
+      <a href="#wishes">🎁 Коробка желаний</a>
+      <a href="#place">📍 Место и правила</a>
+      <a href="#contacts">💬 Контакты</a>
+    </div>
+  </div>
 </header>
 
 <main class="wrap">
@@ -131,46 +163,42 @@ footer b{color:var(--gold)}
   <section id="program">
     <div class="sec-head reveal">
       <h2>Программа <span>вечера</span></h2>
-      <p class="sub">Всё успеем: и потанцевать, и повеселиться, и вручить мелочи, которые запомнятся.</p>
-    <p class="sched reveal"><span class="t">5–7 классы · 14:00–15:00</span> <span class="t">8–11 классы · 17:00–20:00</span></p>
+      <p class="sub">Вас ждёт насыщенный вечер — скучать не придётся!</p>
     </div>
     <div class="cards">
-      <div class="card reveal"><span class="ico">🚪</span><h3>Встреча гостей</h3><p>Приветствие, музыка на входе, первые фото у новогодней фотозоны.</p></div>
-      <div class="card reveal"><span class="ico">🕺</span><h3>Открытие дискотеки</h3><p>Первый общий танец и самые новогодние хиты — площадка оживает.</p></div>
-      <div class="card reveal"><span class="ico">🎄</span><h3>Конкурсы и призы</h3><p>Новогодние игры между треками: участвуют все, выигрывают самые быстрые.</p></div>
+      <div class="card reveal"><span class="ico">🚪</span><h3>Встреча гостей</h3><p>Двери столовой открываются: заходим, осваиваемся, греемся музыкой и предвкушаем праздник.</p><span class="t">14:00 и 17:00</span></div>
+      <div class="card reveal"><span class="ico">🔊</span><h3>Открытие дискотеки</h3><p>Громкая музыка, свет и первые танцы — стартуем новогоднее веселье на полную мощность!</p><span class="t">Сразу после встречи</span></div>
+      <div class="card reveal"><span class="ico">🏆</span><h3>Конкурсы и призы</h3><p>Танцевальные баттлы, загадки и весёлые испытания. Победителям — новогодние подарки!</p><span class="t">В течение вечера</span></div>
     </div>
   </section>
 
   <section id="wishes">
     <div class="sec-head reveal">
       <h2>Коробка <span>желаний</span></h2>
-      <p class="sub">Перед праздником хочется услышать вас — каждого и без лишних глаз.</p>
+      <p class="sub">Загадал желание на Новый год? Отправь его в коробку!</p>
     </div>
     <div class="wish-card reveal">
       <span class="gift">🎁</span>
-      <h3>Напишите пожелание анонимно</h3>
-      <p>Идея для вечера, любимая песня, добрые слова классу или организаторам — всё попадёт в коробку желаний.</p>
-      <p class="note">Желания приходят организаторам <b>без подписи</b>: мы увидим только текст.</p>
-      <p style="margin-top:20px"><a class="btn btn-gold" href="https://t.me/korobka_zhelaniy_bot">✍️ Написать желание</a></p>
-      <p class="sub" style="margin-top:12px;font-size:.88rem">Откроется Telegram-бот — просто напишите ему своё пожелание</p>
+      <h3>Что ты загадал?</h3>
+      <p>Напиши своё желание — оно попадёт прямо в коробку желаний организаторов. Совершенно анонимно!</p>
+      <p style="margin-top:20px"><a class="btn btn-gold" href="https://t.me/korobka_zhelaniy_bot">✨ Написать желание</a></p>
+      <p class="sub" style="margin-top:12px;font-size:.88rem">Откроется в Telegram — просто напиши боту своё пожелание</p>
     </div>
   </section>
 
   <section id="place">
     <div class="sec-head reveal">
       <h2>Место и <span>правила</span></h2>
-      <p class="sub">Чтобы вечер прошёл легко для всех, договоримся о простых вещах.</p>
+      <p class="sub">Всё, что нужно знать перед приходом</p>
     </div>
     <div class="cards">
-      <div class="card reveal"><span class="ico">📍</span><h3>Где</h3><p>[школа / адрес, зал]</p></div>
-      <div class="card reveal"><span class="ico">🕠</span><h3>Когда</h3><p>25 декабря 2026. 5–7 классы: 14:00–15:00, 8–11 классы: 17:00–20:00</p></div>
-    </div>
-    <div class="rules reveal">
-      <ul>
-        <li><b>Удобная обувь</b> — танцевать будем много.</li>
-        <li><b>Телефон заряжен</b> — фотозона и общий кадр ждут.</li>
-        <li><b>Хорошее настроение</b> — обязательно, проверить не откажемся.</li>
-      </ul>
+      <div class="card reveal"><span class="ico">📍</span><h3>Где</h3><p>ул. Ленина, 112, столовая</p></div>
+      <div class="card reveal"><span class="ico">🕒</span><h3>Когда</h3><p>25 декабря 2026.<br>5–7 классы: 14:00–16:00<br>8–11 классы: 17:00–20:00</p></div>
+      <div class="card reveal"><span class="ico">📋</span><h3>Правила</h3><ul class="rules-list">
+        <li><b>Приходите по своей смене</b> — так всем будет комфортно</li>
+        <li>Берите <b>хорошее настроение</b> — обязательно, проверить не откажемся</li>
+        <li><b>Берегите друг друга</b> — праздник должен быть безопасным</li>
+      </ul></div>
     </div>
   </section>
 
@@ -179,14 +207,18 @@ footer b{color:var(--gold)}
       <h2>Контакты <span>организаторов</span></h2>
     </div>
     <p class="reveal">Есть вопрос, идея или трек, который обязательно должен прозвучать этой ночью?</p>
-    <p class="big reveal">Пишите: <b>Тухбатуллина Виолетта</b> — <a class="link-tel" href="https://t.me/vetaaksss">Telegram: @vetaaksss</a> · <a class="link-tel" href="https://t.me/c/1962798449/3160">ВКонтакте</a></p>
-    <p class="reveal">Пожелания и идеи анонимно — через <a class="link-tel" href="#wishes">коробку желаний</a> выше.</p>
+    <p class="big reveal"><b>Тухбатуллина Виолетта</b></p>
+    <p class="reveal">Организатор дискотеки — пишите, отвечу на всё!</p>
+    <p class="c-links reveal">
+      <a class="btn btn-ghost" href="https://t.me/vetaaksss">Telegram: @vetaaksss</a>
+      <a class="btn btn-ghost" href="https://t.me/c/1962798449/3160">ВКонтакте</a>
+    </p>
   </section>
 
 </main>
 
 <footer>
-  <div class="wrap">С наступающим Новым годом! <b>✦ Увидимся 25 декабря ✦</b></div>
+  <div class="wrap">С Новым годом! Сделано с <b>❤</b> для самой тёплой дискотеки года · <b>25.12.2026</b></div>
 </footer>
 
 <script>
